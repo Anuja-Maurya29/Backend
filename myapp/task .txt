@@ -1,0 +1,11 @@
+// our task 
+To create a rest API which return json dat and perform simple CRUD operations 
+
+GET/user => show all users list  done
+GET/user/1 => shiow user with id 1 
+
+POST/user => add new user 
+ 
+ PATCH/user/id => edit user with  id
+
+ DELETE/user/id => delete user with id 
